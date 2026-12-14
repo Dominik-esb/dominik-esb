@@ -4,8 +4,6 @@ Moin, I’m Dominik. I’m a platform engineer based in Hamburg, Germany. I work
 
 I contribute to [windows_exporter](https://github.com/prometheus-community/windows_exporter/pulls?q=is%3Apr+author%3ADominik-esb+is%3Amerged) and build dashboards in Grafana. **Ask me about [Hyper-V monitoring](https://github.com/prometheus-community/windows_exporter/pull/2780)** or getting Windows metrics into Prometheus.
 
-[![GitHub activity, contribution streaks and most used languages](./activity.svg)](https://github.com/Dominik-esb?tab=repositories)
-
 ## Projects
 
 ### [dnac2otel](https://github.com/Dominik-esb/dnac2otel) · Cisco Catalyst Center
@@ -25,6 +23,8 @@ A native Mac app I built around `mimirtool`. I can browse recording rules across
 ### [aap_exporter](https://github.com/Dominik-esb/aap_exporter) · Ansible Automation Platform
 
 A Prometheus exporter for tracking job failures, queue depth and run times. It groups jobs by organization and template, so you can spot a playbook getting slower over time without keeping a separate series for every run.
+
+[![GitHub activity, contribution streaks and most used languages](./activity.svg)](https://github.com/Dominik-esb?tab=repositories)
 
 ---
 
