@@ -8,15 +8,13 @@ I spend a lot of my open source time on the Windows side of Prometheus. If you r
 
 ## Prometheus on Windows
 
-I contribute to [**windows_exporter**](https://github.com/prometheus-community/windows_exporter), particularly the Hyper-V and Failover Clustering collectors. A few of the questions behind my work there:
+One question behind my [Hyper-V Cluster dashboard](https://github.com/prometheus-community/windows_exporter/pull/2780) for **windows_exporter** was simple. If the biggest host goes down, is there enough RAM left to restart all the VMs?
 
-| What I want to know | What I added |
-| --- | --- |
-| How many virtual CPUs have we assigned relative to the host’s capacity? | [Hyper-V CPU allocation ratio](https://github.com/prometheus-community/windows_exporter/pull/2493) |
-| How much space is left on the storage shared by a cluster? | [Cluster Shared Volumes](https://github.com/prometheus-community/windows_exporter/pull/2301) and [storage pool metrics](https://github.com/prometheus-community/windows_exporter/pull/2491) |
-| Can I see what’s happening across the cluster in one place? | [Hyper-V Cluster dashboard for Grafana](https://github.com/prometheus-community/windows_exporter/pull/2780) |
+[![Example showing 128 GiB free under normal conditions and a 128 GiB shortfall after losing the largest host](./capacity.svg)](https://github.com/prometheus-community/windows_exporter/pull/2780)
 
-I’ve also worked on the less visible parts, like [fixing a startup hang in the file collector](https://github.com/prometheus-community/windows_exporter/pull/2371) and [adding log rotation](https://github.com/prometheus-community/windows_exporter/pull/2682).
+In this example, the cluster looks comfortable with 128 GiB free. Take one 256 GiB host offline and you’re short by exactly the same amount.
+
+The dashboard lets you start with the whole cluster, follow a VM as it moves between hosts and drill down to its virtual disks. I’ve also worked on the collectors behind those views, including [CPU allocation](https://github.com/prometheus-community/windows_exporter/pull/2493), [virtual hard disks](https://github.com/prometheus-community/windows_exporter/pull/2693), [Cluster Shared Volumes](https://github.com/prometheus-community/windows_exporter/pull/2301) and [storage pools](https://github.com/prometheus-community/windows_exporter/pull/2491).
 
 [Browse my merged pull requests →](https://github.com/prometheus-community/windows_exporter/pulls?q=is%3Apr+author%3ADominik-esb+is%3Amerged)
 
