@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="216" viewBox="0 0 1000 216">
+  <title>Dominik Eisenberg · Platform Engineer in Hamburg</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".25">
+      <stop stop-color="#0b192c"/><stop offset=".48" stop-color="#102938"/><stop offset="1" stop-color="#216068"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffdc91"/><stop offset="1" stop-color="#f27352"/>
+    </linearGradient>
+    <pattern id="glass" width="10" height="11" patternUnits="userSpaceOnUse">
+      <path d="M1 1h7v8H1z" fill="#58b6b3"/>
+      <path d="M1 1h7L1 9z" fill="#91d8cc"/>
+    </pattern>
+    <pattern id="brick" width="14" height="10" patternUnits="userSpaceOnUse">
+      <path d="M1 1h5v3H1z" fill="#b16851"/>
+    </pattern>
+    <g id="crane" fill="none" stroke="#081c2b" stroke-width="4" stroke-linejoin="round">
+      <path d="M-23 0l17-67h12L23 0M-16-26h32M-7-68v-38h12v38M-39-79h110l-110 8zM-39-79l37-28 62 28M-14-42l26 15M14-42l-26 15"/>
+      <path d="M51-77v36h4" stroke-width="2"/>
+      <path d="M-34-72h16v10h-16z" fill="#081c2b"/>
+    </g>
+  </defs>
+  <rect width="1000" height="216" rx="14" fill="url(#sky)"/>
+  <circle cx="804" cy="104" r="73" fill="url(#sun)"/>
+  <path fill="#29636a" d="M435 173v-9h54v-12h25v-7h22v18h27v-36h23v-17h5v17h14v14h85v-17h110v14h23v-16h12v-19h6v19h39v-7h77v24h43v34z"/>
+  <use href="#crane" transform="translate(902 174)"/>
+  <use href="#crane" transform="translate(969 174) scale(-.64 .64)"/>
+  <use href="#crane" transform="translate(544 174) scale(-.54 .54)"/>
+  <path fill="#0b2736" d="M615 171V78q38 38 61 8t42-9q25 22 62-34v128z"/>
+  <path fill="url(#glass)" d="M619 123V87q35 32 60 2t38-8q27 21 59-26v68z"/>
+  <path fill="url(#brick)" d="M619 130h157v40H619z"/>
+  <path fill="#091d2c" d="M0 169h469v-5h79v-7h89v12h130v-5h59l-12-11h-15v-7h21v-13h16v13h35l-11 19h140v37q0 14-14 14H14q-14 0-14-14z"/>
+  <path stroke="#67c6bc" stroke-width="2" opacity=".55" d="M453 181h83m20 0h61m-120 12h74m21 5h51m-16-11h90m-42 17h70m151-23h104m-132 13h63m-21 10h42"/>
+  <path stroke="#ffae72" stroke-width="3" d="M735 177h130m-92 7h65m-91 6h66m14 0h22m-66 8h42m-50 8h34"/>
+  <path fill="none" stroke="#a3d8ce" stroke-width="2" d="M566 58q7-2 12 4 3-8 12-9m-43 22q6-2 10 3 3-6 10-7m34-37q5-1 8 3 2-5 8-6"/>
+  <text x="44" y="100" fill="#f1f7f5" font-family="Helvetica,Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.6">Dominik Eisenberg</text>
+  <text x="46" y="137" fill="#92d9cf" font-family="monospace" font-size="18" letter-spacing="1">Platform Engineer · Hamburg</text>
+</svg>

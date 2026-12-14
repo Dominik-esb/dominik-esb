@@ -1,96 +1,14 @@
-## 👋 Hey there, I’m Dominik
+![Dominik Eisenberg, Platform Engineer in Hamburg](./harbor.svg)
 
-<h3 align="center">
-  Platform Engineer · Kubernetes · Observability
-</h3>
+Moin, I’m Dominik. I work on Kubernetes platforms. I like figuring out what’s worth measuring and how to get it into Grafana without creating a million time series.
 
-<p align="center">
-  <samp>
-    Based in <b>Hamburg, Germany</b> 🇩🇪 <br/>
-    Building scalable platforms with strong observability foundations
-  </samp>
-</p>
+### Things I’ve built
 
----
+- [**dnac2otel**](https://github.com/Dominik-esb/dnac2otel) turns Cisco Catalyst Center data into OpenTelemetry metrics. You can try the dashboards with a simulated network.
+- [**MLens**](https://github.com/Dominik-esb/M-Lens) gives Grafana Mimir a native macOS interface for editing rules and checking alerts.
+- [**aap_exporter**](https://github.com/Dominik-esb/aap_exporter) exports Ansible job counts and run times to Prometheus, grouped by job template.
+- [**Git v2 proxy for Azure DevOps**](https://github.com/Dominik-esb/git-v2-azuredevops-proxy) serves clones and fetches from a local mirror and sends pushes back to Azure DevOps.
 
-### 🧭 About Me
+I also contribute to [**windows_exporter**](https://github.com/prometheus-community/windows_exporter/pulls?q=is%3Apr+author%3ADominik-esb+is%3Amerged), mostly around Windows metrics and their documentation.
 
-
-<img align="right" width="250" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
-
-
-- 🏗️ Platform Engineer   
-- ☸️ Kubernetes-first mindset (AKS, Helm, ArgoCD, Flux)  
-- 📊 Observability & Monitoring specialist  
-  - Prometheus / Grafana / Grafana Mimir  
-  - Windows & Linux exporters 
-- ⚙️ Automation & GitOps: Terraform, Ansible, ArgoCD  
-- 🧩 Active in Open Source 
-- 💬 Ask me about metrics design, PromQL, exporters & scalable monitoring 👀
-
----
-
-### 🌍 Open Source Focus
-
-- 🪟 **windows_exporter**
-- 📈 **Prometheus**
-- 🧠 **Grafana Mimir**
-- 📊 **Grafana Dashboards & Alerting**
-- 🧪 Metrics correctness, performance & cost efficiency
-
----
-
-### 🔗 Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/dominik-eisenberg-93001422b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
----
-
-### 🛠️ Languages, Tools & Platforms
-
-#### ☸️ Platform & Cloud
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
-
-#### 🔁 Automation & GitOps
-![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-#### 📊 Observability & Monitoring
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Grafana Mimir](https://img.shields.io/badge/Grafana_Mimir-1F60C4?style=for-the-badge&logo=grafana&logoColor=white)
-![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
-
-#### 🧪 Scripting & Containers
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dominik-esb&theme=github-dark" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dominik-esb&show_icons=true&theme=github_dark" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dominik-esb&layout=compact&theme=github_dark" width="48%"/>
-</p>
-
----
-
-### 🧩 What I’m Currently Working On
-
-- Platform engineering with Kubernetes
-- Improving windows_exporter metrics and introducing new metrics 
-- Contributing dashboards, alerts & documentation
+[LinkedIn](https://www.linkedin.com/in/dominik-eisenberg-93001422b/) · [All repositories](https://github.com/Dominik-esb?tab=repositories)
