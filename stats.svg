@@ -9,15 +9,15 @@
 <text x="622" y="93" text-anchor="middle" font-size="20" fill="#92d9cf">Best · days</text>
 <text x="867" y="61" text-anchor="middle" font-size="38" font-weight="700">11</text>
 <text x="867" y="93" text-anchor="middle" font-size="20" fill="#92d9cf">Stars earned</text>
-<rect x="40.00" y="124" width="483.64" height="9" fill="#65d5c0"/>
-<text x="40" y="168" font-size="18" fill="#65d5c0">Go 52.6%</text>
-<rect x="523.64" y="124" width="234.15" height="9" fill="#ffb175"/>
-<text x="228" y="168" font-size="18" fill="#ffb175">Swift 25.5%</text>
-<rect x="757.79" y="124" width="75.98" height="9" fill="#92baff"/>
-<text x="416" y="168" font-size="18" fill="#92baff">Shell 8.3%</text>
-<rect x="833.78" y="124" width="52.35" height="9" fill="#da9ee3"/>
+<rect x="40.00" y="124" width="481.77" height="9" fill="#65d5c0"/>
+<text x="40" y="168" font-size="18" fill="#65d5c0">Go 52.4%</text>
+<rect x="521.77" y="124" width="233.25" height="9" fill="#ffb175"/>
+<text x="228" y="168" font-size="18" fill="#ffb175">Swift 25.4%</text>
+<rect x="755.02" y="124" width="75.69" height="9" fill="#92baff"/>
+<text x="416" y="168" font-size="18" fill="#92baff">Shell 8.2%</text>
+<rect x="830.71" y="124" width="52.15" height="9" fill="#da9ee3"/>
 <text x="604" y="168" font-size="18" fill="#da9ee3">HTML 5.7%</text>
-<rect x="886.13" y="124" width="73.87" height="9" fill="#bbc8d5"/>
-<text x="792" y="168" font-size="18" fill="#bbc8d5">Other 8.0%</text>
+<rect x="882.87" y="124" width="77.13" height="9" fill="#bbc8d5"/>
+<text x="792" y="168" font-size="18" fill="#bbc8d5">Other 8.4%</text>
 <text x="40" y="207" font-size="16" fill="#a5bbcb">Past year of activity · Stars and languages across public, non-fork repos · 2026-12-14</text>
 </g></svg>
