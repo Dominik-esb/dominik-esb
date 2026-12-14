@@ -35,4 +35,8 @@
   <path fill="none" stroke="#a3d8ce" stroke-width="2" d="M566 58q7-2 12 4 3-8 12-9m-43 22q6-2 10 3 3-6 10-7m34-37q5-1 8 3 2-5 8-6"/>
   <text x="44" y="100" fill="#f1f7f5" font-family="Helvetica,Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1.6">Dominik Eisenberg</text>
   <text x="46" y="137" fill="#92d9cf" font-family="monospace" font-size="18" letter-spacing="1">Platform Engineer · Hamburg</text>
+  <g fill="none" stroke="#62d9c0" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M46 192h28v-5h19v4h15v-1h20v-6h14v6h31v-3h15v-7h14v7h18v5h29v-3h18v-5h15v4h21v-9h13v6h25v-2h18v6h24v-4h13"/>
+    <circle cx="406" cy="185" r="3" fill="#62d9c0"/>
+  </g>
 </svg>
