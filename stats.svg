@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232">
+<rect width="1000" height="232" rx="14" fill="#0b192c"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#f1f7f5">
+<text x="132" y="61" text-anchor="middle" font-size="38" font-weight="700">276</text>
+<text x="132" y="93" text-anchor="middle" font-size="20" fill="#92d9cf">Contributions</text>
+<text x="377" y="61" text-anchor="middle" font-size="38" font-weight="700">1</text>
+<text x="377" y="93" text-anchor="middle" font-size="20" fill="#92d9cf">Streak · days</text>
+<text x="622" y="61" text-anchor="middle" font-size="38" font-weight="700">6</text>
+<text x="622" y="93" text-anchor="middle" font-size="20" fill="#92d9cf">Best · days</text>
+<text x="867" y="61" text-anchor="middle" font-size="38" font-weight="700">11</text>
+<text x="867" y="93" text-anchor="middle" font-size="20" fill="#92d9cf">Stars earned</text>
+<rect x="40.00" y="124" width="483.64" height="9" fill="#65d5c0"/>
+<text x="40" y="168" font-size="18" fill="#65d5c0">Go 52.6%</text>
+<rect x="523.64" y="124" width="234.15" height="9" fill="#ffb175"/>
+<text x="228" y="168" font-size="18" fill="#ffb175">Swift 25.5%</text>
+<rect x="757.79" y="124" width="75.98" height="9" fill="#92baff"/>
+<text x="416" y="168" font-size="18" fill="#92baff">Shell 8.3%</text>
+<rect x="833.78" y="124" width="52.35" height="9" fill="#da9ee3"/>
+<text x="604" y="168" font-size="18" fill="#da9ee3">HTML 5.7%</text>
+<rect x="886.13" y="124" width="73.87" height="9" fill="#bbc8d5"/>
+<text x="792" y="168" font-size="18" fill="#bbc8d5">Other 8.0%</text>
+<text x="40" y="207" font-size="16" fill="#a5bbcb">Past year of activity · Stars and languages across public, non-fork repos · 2026-12-14</text>
+</g></svg>

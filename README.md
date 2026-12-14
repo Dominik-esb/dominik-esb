@@ -4,6 +4,8 @@ Moin, I’m Dominik. I’m a platform engineer based in Hamburg, Germany. I work
 
 I spend a lot of my open source time on the Windows side of Prometheus. If you run Hyper-V, you might already be using some of my work.
 
+[![GitHub contributions, streaks, stars and languages](./stats.svg)](https://github.com/Dominik-esb?tab=repositories)
+
 ## Prometheus on Windows
 
 I contribute to [**windows_exporter**](https://github.com/prometheus-community/windows_exporter), particularly the Hyper-V and Failover Clustering collectors. A few of the questions behind my work there:
