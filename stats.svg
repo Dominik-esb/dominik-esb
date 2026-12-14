@@ -1,23 +1,343 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232">
-<rect width="1000" height="232" rx="14" fill="#0b192c"/>
-<g font-family="Helvetica,Arial,sans-serif" fill="#f1f7f5">
-<text x="132" y="61" text-anchor="middle" font-size="38" font-weight="700">276</text>
-<text x="132" y="93" text-anchor="middle" font-size="20" fill="#92d9cf">Contributions</text>
-<text x="377" y="61" text-anchor="middle" font-size="38" font-weight="700">1</text>
-<text x="377" y="93" text-anchor="middle" font-size="20" fill="#92d9cf">Streak · days</text>
-<text x="622" y="61" text-anchor="middle" font-size="38" font-weight="700">6</text>
-<text x="622" y="93" text-anchor="middle" font-size="20" fill="#92d9cf">Best · days</text>
-<text x="867" y="61" text-anchor="middle" font-size="38" font-weight="700">11</text>
-<text x="867" y="93" text-anchor="middle" font-size="20" fill="#92d9cf">Stars earned</text>
-<rect x="40.00" y="124" width="481.77" height="9" fill="#65d5c0"/>
-<text x="40" y="168" font-size="18" fill="#65d5c0">Go 52.4%</text>
-<rect x="521.77" y="124" width="233.25" height="9" fill="#ffb175"/>
-<text x="228" y="168" font-size="18" fill="#ffb175">Swift 25.4%</text>
-<rect x="755.02" y="124" width="75.69" height="9" fill="#92baff"/>
-<text x="416" y="168" font-size="18" fill="#92baff">Shell 8.2%</text>
-<rect x="830.71" y="124" width="52.15" height="9" fill="#da9ee3"/>
-<text x="604" y="168" font-size="18" fill="#da9ee3">HTML 5.7%</text>
-<rect x="882.87" y="124" width="77.13" height="9" fill="#bbc8d5"/>
-<text x="792" y="168" font-size="18" fill="#bbc8d5">Other 8.4%</text>
-<text x="40" y="207" font-size="16" fill="#a5bbcb">Past year of activity · Stars and languages across public, non-fork repos · 2026-12-14</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340">
+<rect width="1000" height="340" rx="14" fill="#0d1622"/>
+<path d="M505 32V308" stroke="#293848"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="32" y="44" text-anchor="start" font-size="23" font-weight="600" fill="#75baff">Contributions</text>
+<text x="470" y="43" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">276 in 12 months</text>
+<g transform="translate(158 89)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(141 95)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(175 95)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(124 101)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(158 101)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(192 101)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(107 107)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(141 107)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(175 107)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(209 107)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(90 113)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(124 113)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(158 113)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(192 113)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(226 113)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(73 119)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(107 119)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(141 119)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(175 119)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(209 119)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(243 113)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(56 125)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(90 125)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(124 125)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(158 125)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(192 119)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(226 125)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(260 125)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(73 131)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(107 131)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(141 113)" fill="#37c671">
+<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(175 131)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(209 131)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(243 125)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(277 131)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(90 137)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(124 137)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(158 137)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(192 137)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(226 137)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(260 113)" fill="#87eda2">
+<path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(294 113)" fill="#87eda2">
+<path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(107 143)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(141 137)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(175 143)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(209 143)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(243 125)" fill="#37c671">
+<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(277 131)" fill="#19985b">
+<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(311 125)" fill="#37c671">
+<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(124 149)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(158 149)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(192 149)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(226 143)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(260 149)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(294 143)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(328 149)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(141 155)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(175 155)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(209 155)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(243 155)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(277 155)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(311 137)" fill="#37c671">
+<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(345 155)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(158 161)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(192 161)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(226 149)" fill="#19985b">
+<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(260 161)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(294 161)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(328 137)" fill="#87eda2">
+<path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(362 161)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(175 167)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(209 167)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(243 167)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(277 155)" fill="#19985b">
+<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(311 167)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(345 161)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(379 167)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(192 173)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(226 173)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(260 173)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(294 173)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(328 161)" fill="#19985b">
+<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(362 173)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(396 173)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(209 179)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(243 179)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(277 179)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(311 179)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(345 179)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(379 173)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(413 167)" fill="#19985b">
+<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(226 185)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(260 185)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(294 185)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(328 185)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(362 173)" fill="#19985b">
+<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(396 167)" fill="#37c671">
+<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(430 185)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(243 191)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(277 167)" fill="#87eda2">
+<path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(311 191)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(345 191)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(379 185)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(413 179)" fill="#19985b">
+<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(447 191)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(260 197)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(294 185)" fill="#19985b">
+<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(328 197)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(362 179)" fill="#37c671">
+<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(396 197)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(430 161)" fill="#87eda2">
+<path d="M-16 0l16 5.5 16-5.5v36l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v36l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(277 203)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(311 197)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(345 197)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(379 203)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(294 209)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(328 191)" fill="#37c671">
+<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(362 209)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(311 215)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(345 215)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(328 221)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<text x="32" y="259" text-anchor="start" font-size="16" font-weight="400" fill="#bdcbd9">Last 18 weeks</text>
+<rect x="378" y="246" width="14" height="14" rx="3" fill="#263747"/>
+<rect x="397" y="246" width="14" height="14" rx="3" fill="#136044"/>
+<rect x="416" y="246" width="14" height="14" rx="3" fill="#19985b"/>
+<rect x="435" y="246" width="14" height="14" rx="3" fill="#37c671"/>
+<rect x="454" y="246" width="14" height="14" rx="3" fill="#87eda2"/>
+<text x="32" y="306" text-anchor="start" font-size="19" font-weight="400" fill="#eef5fc">Current streak  1 day</text>
+<text x="470" y="306" text-anchor="end" font-size="19" font-weight="400" fill="#eef5fc">12-month best  6 days</text>
+<text x="540" y="44" text-anchor="start" font-size="23" font-weight="600" fill="#75baff">Most used languages</text>
+<text x="540" y="86" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">Go</text>
+<rect x="666" y="75" width="228.00" height="10" rx="5" fill="#243344"/>
+<rect x="666" y="75" width="119.40" height="10" rx="5" fill="#55c9e6"/>
+<text x="968" y="86" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">52.4%</text>
+<text x="540" y="122" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">Swift</text>
+<rect x="666" y="111" width="228.00" height="10" rx="5" fill="#243344"/>
+<rect x="666" y="111" width="57.81" height="10" rx="5" fill="#ff9570"/>
+<text x="968" y="122" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">25.4%</text>
+<text x="540" y="158" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">Shell</text>
+<rect x="666" y="147" width="228.00" height="10" rx="5" fill="#243344"/>
+<rect x="666" y="147" width="18.76" height="10" rx="5" fill="#88d976"/>
+<text x="968" y="158" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">8.2%</text>
+<text x="540" y="194" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">HTML</text>
+<rect x="666" y="183" width="228.00" height="10" rx="5" fill="#243344"/>
+<rect x="666" y="183" width="12.92" height="10" rx="5" fill="#b39af8"/>
+<text x="968" y="194" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">5.7%</text>
+<text x="540" y="230" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">Other</text>
+<rect x="666" y="219" width="228.00" height="10" rx="5" fill="#243344"/>
+<rect x="666" y="219" width="19.12" height="10" rx="5" fill="#8194a8"/>
+<text x="968" y="230" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">8.4%</text>
+<text x="540" y="259" text-anchor="start" font-size="16" font-weight="400" fill="#bdcbd9">By code size · public repos excluding forks</text>
+<text x="540" y="306" text-anchor="start" font-size="19" font-weight="400" fill="#eef5fc">8 repositories</text>
+<text x="968" y="306" text-anchor="end" font-size="19" font-weight="400" fill="#eef5fc">★  11 stars</text>
 </g></svg>

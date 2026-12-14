@@ -2,21 +2,9 @@
 
 Moin, I’m Dominik. I’m a platform engineer based in Hamburg, Germany. I work with Kubernetes on Azure, mostly around deployment automation and monitoring.
 
-I spend a lot of my open source time on the Windows side of Prometheus. If you run Hyper-V, you might already be using some of my work.
+I contribute to [windows_exporter](https://github.com/prometheus-community/windows_exporter/pulls?q=is%3Apr+author%3ADominik-esb+is%3Amerged) and build dashboards in Grafana. **Ask me about [Hyper-V monitoring](https://github.com/prometheus-community/windows_exporter/pull/2780)** or getting Windows metrics into Prometheus.
 
-[![GitHub contributions, streaks, stars and languages](./stats.svg)](https://github.com/Dominik-esb?tab=repositories)
-
-## Prometheus on Windows
-
-One question behind my [Hyper-V Cluster dashboard](https://github.com/prometheus-community/windows_exporter/pull/2780) for **windows_exporter** was simple. If the biggest host goes down, is there enough RAM left to restart all the VMs?
-
-[![Example showing 128 GiB free under normal conditions and a 128 GiB shortfall after losing the largest host](./capacity.svg)](https://github.com/prometheus-community/windows_exporter/pull/2780)
-
-In this example, the cluster looks comfortable with 128 GiB free. Take one 256 GiB host offline and you’re short by exactly the same amount.
-
-The dashboard lets you start with the whole cluster, follow a VM as it moves between hosts and drill down to its virtual disks. I’ve also worked on the collectors behind those views, including [CPU allocation](https://github.com/prometheus-community/windows_exporter/pull/2493), [virtual hard disks](https://github.com/prometheus-community/windows_exporter/pull/2693), [Cluster Shared Volumes](https://github.com/prometheus-community/windows_exporter/pull/2301) and [storage pools](https://github.com/prometheus-community/windows_exporter/pull/2491).
-
-[Browse my merged pull requests →](https://github.com/prometheus-community/windows_exporter/pulls?q=is%3Apr+author%3ADominik-esb+is%3Amerged)
+[![GitHub activity, contribution streaks and most used languages](./stats.svg)](https://github.com/Dominik-esb?tab=repositories)
 
 ## Projects
 
