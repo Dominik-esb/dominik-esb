@@ -312,6 +312,8 @@
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(345 215)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(379 215)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(328 221)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <text x="32" y="259" text-anchor="start" font-size="16" font-weight="400" fill="#bdcbd9">Last 18 weeks</text>
@@ -320,7 +322,7 @@
 <rect x="416" y="246" width="14" height="14" rx="3" fill="#19985b"/>
 <rect x="435" y="246" width="14" height="14" rx="3" fill="#37c671"/>
 <rect x="454" y="246" width="14" height="14" rx="3" fill="#87eda2"/>
-<text x="32" y="306" text-anchor="start" font-size="19" font-weight="400" fill="#eef5fc">Current streak  2 days</text>
+<text x="32" y="306" text-anchor="start" font-size="19" font-weight="400" fill="#eef5fc">Current streak  0 days</text>
 <text x="470" y="306" text-anchor="end" font-size="19" font-weight="400" fill="#eef5fc">12-month best  6 days</text>
 <text x="540" y="44" text-anchor="start" font-size="23" font-weight="600" fill="#75baff">Most used languages</text>
 <text x="540" y="86" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">Go</text>
