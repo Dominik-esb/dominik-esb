@@ -316,6 +316,8 @@
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(328 221)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(362 221)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <text x="32" y="259" text-anchor="start" font-size="16" font-weight="400" fill="#bdcbd9">Last 18 weeks</text>
 <rect x="378" y="246" width="14" height="14" rx="3" fill="#263747"/>
 <rect x="397" y="246" width="14" height="14" rx="3" fill="#136044"/>
