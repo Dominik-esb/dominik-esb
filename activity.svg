@@ -3,7 +3,7 @@
 <path d="M505 32V308" stroke="#293848"/>
 <g font-family="Helvetica,Arial,sans-serif">
 <text x="32" y="44" text-anchor="start" font-size="23" font-weight="600" fill="#75baff">Contributions</text>
-<text x="470" y="43" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">281 in 12 months</text>
+<text x="470" y="43" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">282 in 12 months</text>
 <g transform="translate(158 89)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(141 95)" fill="#263747">
@@ -316,7 +316,11 @@
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(328 221)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(362 221)" fill="#263747">
+<g transform="translate(362 215)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(345 227)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <text x="32" y="259" text-anchor="start" font-size="16" font-weight="400" fill="#bdcbd9">Last 18 weeks</text>
 <rect x="378" y="246" width="14" height="14" rx="3" fill="#263747"/>
@@ -324,7 +328,7 @@
 <rect x="416" y="246" width="14" height="14" rx="3" fill="#19985b"/>
 <rect x="435" y="246" width="14" height="14" rx="3" fill="#37c671"/>
 <rect x="454" y="246" width="14" height="14" rx="3" fill="#87eda2"/>
-<text x="32" y="306" text-anchor="start" font-size="19" font-weight="400" fill="#eef5fc">Current streak  0 days</text>
+<text x="32" y="306" text-anchor="start" font-size="19" font-weight="400" fill="#eef5fc">Current streak  1 day</text>
 <text x="470" y="306" text-anchor="end" font-size="19" font-weight="400" fill="#eef5fc">12-month best  6 days</text>
 <text x="540" y="44" text-anchor="start" font-size="23" font-weight="600" fill="#75baff">Most used languages</text>
 <text x="540" y="86" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">Go</text>
