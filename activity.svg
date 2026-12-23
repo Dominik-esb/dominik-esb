@@ -3,7 +3,7 @@
 <path d="M505 32V308" stroke="#293848"/>
 <g font-family="Helvetica,Arial,sans-serif">
 <text x="32" y="44" text-anchor="start" font-size="23" font-weight="600" fill="#75baff">Contributions</text>
-<text x="470" y="43" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">282 in 12 months</text>
+<text x="470" y="43" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">283 in 12 months</text>
 <g transform="translate(158 89)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(141 95)" fill="#263747">
@@ -307,6 +307,10 @@
 <g transform="translate(328 209)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(362 209)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(396 203)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(311 215)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
