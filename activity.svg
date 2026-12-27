@@ -3,7 +3,7 @@
 <path d="M505 32V308" stroke="#293848"/>
 <g font-family="Helvetica,Arial,sans-serif">
 <text x="32" y="44" text-anchor="start" font-size="23" font-weight="600" fill="#75baff">Contributions</text>
-<text x="470" y="43" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">303 in 12 months</text>
+<text x="470" y="43" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">317 in 12 months</text>
 <g transform="translate(158 89)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(141 95)" fill="#263747">
@@ -22,31 +22,35 @@
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(175 107)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(209 107)" fill="#263747">
+<g transform="translate(209 101)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(90 113)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(124 113)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(158 113)" fill="#263747">
+<g transform="translate(158 107)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(192 113)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(226 107)" fill="#136044">
-<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<g transform="translate(226 113)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(73 119)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(107 119)" fill="#263747">
+<g transform="translate(107 101)" fill="#37c671">
+<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(141 119)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(175 113)" fill="#136044">
+<g transform="translate(175 119)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(209 113)" fill="#136044">
 <path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
 <path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(209 119)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(243 119)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
@@ -54,59 +58,59 @@
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(90 125)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(124 107)" fill="#37c671">
-<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
+<g transform="translate(124 125)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(158 125)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(192 125)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(226 119)" fill="#136044">
-<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<g transform="translate(226 101)" fill="#87eda2">
+<path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(260 125)" fill="#263747">
+<g transform="translate(260 101)" fill="#87eda2">
+<path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(73 131)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(107 131)" fill="#263747">
+<g transform="translate(107 125)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(141 131)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(175 131)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(209 131)" fill="#263747">
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(243 107)" fill="#87eda2">
-<path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(277 107)" fill="#87eda2">
-<path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(90 137)" fill="#263747">
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(124 131)" fill="#136044">
-<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(158 137)" fill="#263747">
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(192 137)" fill="#263747">
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(226 119)" fill="#37c671">
+<g transform="translate(209 113)" fill="#37c671">
 <path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
 <path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(260 125)" fill="#19985b">
+<g transform="translate(243 119)" fill="#19985b">
 <path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
 <path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(294 119)" fill="#37c671">
+<g transform="translate(277 113)" fill="#37c671">
 <path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
 <path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(90 137)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(124 137)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(158 137)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(192 131)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(226 137)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(260 131)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(294 137)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(107 143)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
@@ -114,15 +118,13 @@
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(175 143)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(209 137)" fill="#136044">
-<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<g transform="translate(209 143)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(243 143)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(277 137)" fill="#136044">
-<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<g transform="translate(277 125)" fill="#37c671">
+<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(311 143)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
@@ -130,15 +132,17 @@
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(158 149)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(192 149)" fill="#263747">
+<g transform="translate(192 137)" fill="#19985b">
+<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(226 149)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(260 149)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(294 131)" fill="#37c671">
-<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
+<g transform="translate(294 125)" fill="#87eda2">
+<path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(328 149)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
@@ -146,17 +150,17 @@
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(175 155)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(209 143)" fill="#19985b">
+<g transform="translate(209 155)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(243 143)" fill="#19985b">
 <path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
 <path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(243 155)" fill="#263747">
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(277 155)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(311 131)" fill="#87eda2">
-<path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
+<g transform="translate(311 149)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(345 155)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
@@ -166,15 +170,13 @@
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(226 161)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(260 149)" fill="#19985b">
+<g transform="translate(260 161)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(294 149)" fill="#19985b">
 <path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
 <path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(294 161)" fill="#263747">
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(328 155)" fill="#136044">
-<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<g transform="translate(328 161)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(362 161)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
@@ -186,13 +188,15 @@
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(277 167)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(311 155)" fill="#19985b">
+<g transform="translate(311 167)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(345 161)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(379 155)" fill="#19985b">
 <path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
 <path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(345 167)" fill="#263747">
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(379 167)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(192 173)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
@@ -202,131 +206,117 @@
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(294 173)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(328 173)" fill="#263747">
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(362 167)" fill="#136044">
-<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(396 161)" fill="#19985b">
+<g transform="translate(328 161)" fill="#19985b">
 <path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
 <path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(362 155)" fill="#37c671">
+<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(396 173)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(209 179)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(243 179)" fill="#263747">
+<g transform="translate(243 155)" fill="#87eda2">
+<path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(277 179)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(311 179)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(345 167)" fill="#19985b">
+<g transform="translate(345 173)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(379 167)" fill="#19985b">
 <path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
 <path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(379 161)" fill="#37c671">
-<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(413 179)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(226 185)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(260 161)" fill="#87eda2">
-<path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
+<g transform="translate(260 173)" fill="#19985b">
+<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(294 185)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(328 185)" fill="#263747">
+<g transform="translate(328 167)" fill="#37c671">
+<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(362 179)" fill="#136044">
-<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<g transform="translate(362 185)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(396 173)" fill="#19985b">
-<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
+<g transform="translate(396 149)" fill="#87eda2">
+<path d="M-16 0l16 5.5 16-5.5v36l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v36l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(430 185)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(243 191)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(277 179)" fill="#19985b">
-<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
+<g transform="translate(277 185)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(311 191)" fill="#263747">
+<g transform="translate(311 185)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(345 173)" fill="#37c671">
+<g transform="translate(345 191)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(379 173)" fill="#37c671">
 <path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
 <path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(379 191)" fill="#263747">
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(413 155)" fill="#87eda2">
-<path d="M-16 0l16 5.5 16-5.5v36l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v36l-16 5.5z" fill="#093e32"/>
+<g transform="translate(413 179)" fill="#19985b">
+<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(447 191)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(260 197)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(294 191)" fill="#136044">
-<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<g transform="translate(294 179)" fill="#37c671">
+<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(328 191)" fill="#136044">
-<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
+<g transform="translate(328 197)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(362 197)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(396 179)" fill="#37c671">
-<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(430 185)" fill="#19985b">
-<path d="M-16 0l16 5.5 16-5.5v12l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v12l-16 5.5z" fill="#093e32"/>
+<g transform="translate(396 197)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(277 203)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(311 185)" fill="#37c671">
-<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
+<g transform="translate(311 203)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(345 203)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(379 203)" fill="#263747">
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(413 203)" fill="#263747">
+<g transform="translate(379 197)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(294 209)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(328 209)" fill="#263747">
+<g transform="translate(328 203)" fill="#136044">
+<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(362 209)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(396 203)" fill="#136044">
-<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(311 215)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(345 209)" fill="#136044">
-<path d="M-16 0l16 5.5 16-5.5v6l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v6l-16 5.5z" fill="#093e32"/>
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(379 215)" fill="#263747">
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(328 221)" fill="#263747">
-<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(362 191)" fill="#87eda2">
+<g transform="translate(345 185)" fill="#87eda2">
 <path d="M-16 0l16 5.5 16-5.5v30l-16 5.5-16-5.5z" fill="#106443"/>
 <path d="M0 5.5l16-5.5v30l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(345 227)" fill="#263747">
+<g transform="translate(328 197)" fill="#87eda2">
+<path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <text x="32" y="259" text-anchor="start" font-size="16" font-weight="400" fill="#bdcbd9">Last 18 weeks</text>
 <rect x="378" y="246" width="14" height="14" rx="3" fill="#263747"/>
@@ -334,7 +324,7 @@
 <rect x="416" y="246" width="14" height="14" rx="3" fill="#19985b"/>
 <rect x="435" y="246" width="14" height="14" rx="3" fill="#37c671"/>
 <rect x="454" y="246" width="14" height="14" rx="3" fill="#87eda2"/>
-<text x="32" y="306" text-anchor="start" font-size="19" font-weight="400" fill="#eef5fc">Current streak  1 day</text>
+<text x="32" y="306" text-anchor="start" font-size="19" font-weight="400" fill="#eef5fc">Current streak  2 days</text>
 <text x="470" y="306" text-anchor="end" font-size="19" font-weight="400" fill="#eef5fc">12-month best  6 days</text>
 <text x="540" y="44" text-anchor="start" font-size="23" font-weight="600" fill="#75baff">Most used languages</text>
 <text x="540" y="86" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">Go</text>
