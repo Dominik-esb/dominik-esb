@@ -3,7 +3,7 @@
 <path d="M505 32V308" stroke="#293848"/>
 <g font-family="Helvetica,Arial,sans-serif">
 <text x="32" y="44" text-anchor="start" font-size="23" font-weight="600" fill="#75baff">Contributions</text>
-<text x="470" y="43" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">317 in 12 months</text>
+<text x="470" y="43" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">316 in 12 months</text>
 <g transform="translate(158 89)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(141 95)" fill="#263747">
@@ -290,6 +290,8 @@
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(396 197)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(430 197)" fill="#263747">
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(277 203)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(311 203)" fill="#263747">
@@ -324,7 +326,7 @@
 <rect x="416" y="246" width="14" height="14" rx="3" fill="#19985b"/>
 <rect x="435" y="246" width="14" height="14" rx="3" fill="#37c671"/>
 <rect x="454" y="246" width="14" height="14" rx="3" fill="#87eda2"/>
-<text x="32" y="306" text-anchor="start" font-size="19" font-weight="400" fill="#eef5fc">Current streak  2 days</text>
+<text x="32" y="306" text-anchor="start" font-size="19" font-weight="400" fill="#eef5fc">Current streak  0 days</text>
 <text x="470" y="306" text-anchor="end" font-size="19" font-weight="400" fill="#eef5fc">12-month best  6 days</text>
 <text x="540" y="44" text-anchor="start" font-size="23" font-weight="600" fill="#75baff">Most used languages</text>
 <text x="540" y="86" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">Go</text>
