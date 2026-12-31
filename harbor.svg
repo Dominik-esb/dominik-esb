@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+  <title>Dominik Eisenberg · windows_exporter maintainer</title>
+  <desc>Hamburg on 31 Dec 2026 at 18:30 local time. Showers, 5°C. The Elbphilharmonie and the harbor seen from my desk. Recent public commits scroll on the monitor.</desc>
+  <style>
+    text {font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:16px}
+    @keyframes log {
+      0%,10.375%{transform:translateY(0px)}
+12.5%,22.875%{transform:translateY(-66px)}
+25%,35.375%{transform:translateY(-132px)}
+37.5%,47.875%{transform:translateY(-198px)}
+50%,60.375%{transform:translateY(-264px)}
+62.5%,72.875%{transform:translateY(-330px)}
+75%,85.375%{transform:translateY(-396px)}
+87.5%,97.875%{transform:translateY(-462px)}
+100%{transform:translateY(-528px)}
+    }
+    @keyframes rain {to {transform:translate(-20px,80px)}}
+    @keyframes snow {to {transform:translateY(80px)}}
+    @keyframes drift {to {transform:translateX(42px)}}
+    @keyframes bob {to {transform:translateY(-2px)}}
+    @keyframes shimmer {to {transform:translateX(6px);opacity:.55}}
+    @keyframes blink {50% {opacity:0}}
+    @keyframes bolt {0%,75%,81%,100% {opacity:0} 77% {opacity:.85}}
+    @keyframes steam {from {transform:translateY(4px);opacity:0} 40% {opacity:.5} to {transform:translateY(-12px);opacity:0}}
+    @media (prefers-reduced-motion:no-preference) {
+      .log {animation:log 32s ease-in-out infinite}
+      .rain {animation:rain .7s linear infinite}
+      .snow {animation:snow 4s linear infinite}
+      .drift {animation:drift 22s linear infinite alternate}
+      .bolt {animation:bolt 9s linear infinite}
+      .bob {animation:bob 1.8s steps(2) infinite alternate}
+      .shimmer {animation:shimmer 2.4s steps(3) infinite alternate}
+      .blink {animation:blink 1.2s steps(1) infinite}
+      .steam {animation:steam 3s ease-out infinite}
+      .sleep {animation:bob 2.4s steps(2) infinite alternate}
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1000" height="470" rx="14"/></clipPath>
+    <clipPath id="view"><rect width="336" height="236"/></clipPath>
+    <clipPath id="screen"><rect x="428" y="188" width="408" height="132"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#111a38"/><stop offset=".62" stop-color="#2c4971"/><stop offset="1" stop-color="#6f829e"/>
+    </linearGradient>
+    <linearGradient id="fog" x2="0" y2="1">
+      <stop stop-color="#e4edf5" stop-opacity=".16"/><stop offset=".74" stop-color="#e4edf5" stop-opacity=".81"/><stop offset="1" stop-color="#bbd0df" stop-opacity=".36"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="0" y2="1">
+      <stop stop-color="#ffbf5b" stop-opacity=".4"/><stop offset="1" stop-color="#ffa049" stop-opacity=".05"/>
+    </linearGradient>
+    <radialGradient id="warm">
+      <stop stop-color="#ffac46" stop-opacity=".37"/><stop offset="1" stop-color="#ff7831" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool">
+      <stop stop-color="#479bc2" stop-opacity=".54"/><stop offset="1" stop-color="#407dd5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="wall" width="48" height="48" patternUnits="userSpaceOnUse">
+      <rect width="48" height="48" fill="#192139"/><path fill="#1d2640" d="M5 0h22v48H5z"/><path fill="#151d33" d="M0 0h2v48H0z"/>
+    </pattern>
+    <pattern id="planks" width="260" height="36" patternUnits="userSpaceOnUse">
+      <rect width="260" height="36" fill="#583846"/>
+      <path fill="#71434a" d="M0 1h260v15H0zM51 20h92v2H51zM221 26h39v2h-39zM0 26h22v2H0z"/>
+      <path fill="#462d3a" d="M0 0h260v2H0zM0 16h260v3H0zM58 0h4v18h-4zM190 18h4v18h-4z"/>
+      <path fill="#835054" d="M8 5h32v2H8zM186 10h55v2h-55zM78 11h65v2H78z"/>
+    </pattern>
+    <!-- Harbor details are in window coordinates. -->
+    <pattern id="drops" width="100" height="80" patternUnits="userSpaceOnUse" patternTransform="skewX(-14.036)">
+      <path stroke="#bce8ff" stroke-width="1.5" d="M5 8v12M36 21v8M66 3v8M20 47v8M87 33v12M53 51v12M87 68v8"/>
+    </pattern>
+    <pattern id="flakes" width="84" height="80" patternUnits="userSpaceOnUse">
+      <path fill="#fff" d="M2 32h3v3H2zM51 18h2v2h-2zM28 66h3v3h-3zM70 45h2v2h-2zM11 4h2v2h-2zM59 73h3v3h-3z"/>
+    </pattern>
+    <pattern id="windows" width="8" height="9" patternUnits="userSpaceOnUse">
+      <rect width="8" height="9" fill="#18455f"/>
+      <path fill="#50b2b7" d="M0 0h6v7H0z"/><path fill="#e1fff4" opacity=".48" d="M0 0h6L0 7z"/>
+    </pattern>
+    <pattern id="brick" width="13" height="8" patternUnits="userSpaceOnUse">
+      <rect width="13" height="8" fill="#743f45"/>
+      <path fill="#c36b51" d="M0 0h11v2H0zM4 4h6v2H4z"/>
+      <path fill="#382939" d="M1 2h3v4H1z"/>
+    </pattern>
+    <path id="stars" fill="#fff9cd" d="M12 17h2v2h-2zM54 90h3v3h-3zM135 40h3v3h-3zM183 9h2v2h-2zM213 40h2v2h-2zM256 53h3v3h-3zM290 22h3v3h-3zM316 88h2v2h-2zM122 91h2v2h-2zM198 73h3v3h-3zM31 55h2v2h-2zM262 8h2v2h-2z"/>
+    <g id="sun">
+      <circle cx="41" cy="33" r="52" fill="url(#warm)"/>
+      <path fill="#fff1a0" d="M31 15h20v4h5v5h4v18h-4v5h-5v4H31v-4h-5v-5h-4V24h4v-5h5z"/>
+    </g>
+    <g id="moon">
+      <circle cx="41" cy="34" r="48" fill="url(#cool)"/>
+      <path fill="#fff3cd" d="M37 15h7v4h-5v6h-3v11h4v5h6v3h15v4h-5v4H34v-4h-6v-6h-4V26h4v-6h9z"/>
+    </g>
+    <path id="clouds" fill="#c6d9fc" d="M-65 33h40v-8h32v6h15v7h26v6H-65zM74 24h21V14h17V8h31v5h20v10h21v6H74zM181 54h21v-9h19v-7h38v10h26v6h16v6H181zM280 23h21v-7h23V5h34v23h-78zM-36 107h34v-8h32v5h18v7h-84z"/>
+    <g id="crane" fill="none" stroke="#101c33" stroke-width="4" stroke-linejoin="round">
+      <path d="M-21 0l16-62H5L21 0M-14-26h28M-6-62v-38H5v38M-36-73H66l-102 7zM-36-73l34-27 56 27M-12-39l24 14M12-39l-24 14"/>
+      <path d="M49-71v37h4" stroke-width="2"/>
+      <path d="M-32-66h16v10h-16z" fill="#101c33"/>
+      <path d="M-2-104h4v4h-4z" fill="#ff795a" stroke="none"/>
+    </g>
+    <pattern id="keys" width="11" height="6" patternUnits="userSpaceOnUse">
+      <rect width="9" height="4" fill="#8195b4"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="470" fill="url(#wall)"/>
+    <ellipse cx="198" cy="170" rx="340" ry="350" fill="url(#cool)"/>
+    <ellipse cx="642" cy="86" rx="311" ry="180" fill="url(#warm)" opacity=".51"/>
+    <path fill="#101426" d="M0 400h1000v26H0z"/>
+    <path fill="#76474a" d="M0 403h1000v14H0z"/><path fill="#ac6553" d="M0 403h1000v4H0z"/>
+    <rect y="421" width="1000" height="49" fill="url(#planks)"/>
+    <path fill="#0c1225" opacity=".44" d="M0 421h1000v6H0zM292 426h650v9H292zM27 428h137v8H27z"/>
+
+    <!-- The window and the original Elbphilharmonie skyline. -->
+    <path fill="#0a1125" d="M26 26h368v276H26z"/>
+    <path fill="#4a6382" d="M30 30h360v260H30z"/>
+    <path fill="#1e304b" d="M32 34h354v256H32z"/>
+    <g transform="translate(42 42)">
+      <g clip-path="url(#view)">
+        <rect width="336" height="192" fill="url(#sky)"/>
+        <g class="drift" opacity="0.28"><use href="#clouds"/></g><use href="#clouds" transform="translate(-65 34)" opacity=".22"/>
+        <path fill="#314e6c" d="M0 187v-40h12v-8h14v-16h4v16h26v12h17v-8h26v-5h7v-15h6v-8h6v-17h3v17h5v9h5v19h20v-8h21v12h60v-13h40v9h12v-24h4v-7h4V98h3v14h4v7h4v24h12v-9h21v53z"/>
+        <path fill="#263951" d="M0 191v-30h24v-9h16v6h32v10h19v-12h25v-6h23v10h25v19h73v-27h32v7h15v-7l10-9 10 9v9h8v-6l12-10 12 10v36z"/>
+        <path stroke="#ffd389" stroke-width="3" stroke-dasharray="4 5 4 14 2 7" d="M0 171h332M10 178h328"/>
+        <use href="#crane" transform="translate(29 190) scale(.92)"/>
+        <use href="#crane" transform="translate(305 190) scale(-.71 .71)"/>
+        <path fill="#0b2138" d="M132 190V109q30 30 49 6t35-7q20 16 52-28v110z"/>
+        <path fill="url(#windows)" d="M136 149v-31q26 21 47-1t32-6q21 15 49-20v58z"/>
+        <path fill="#bae6ed" opacity=".36" d="M145 149l18-21h13l-18 21zM218 149l26-34 11-7-32 41z"/>
+        <path fill="#ffd389" d="M136 151h128v3H136zM154 135h6v7h-6zM194 117h6v7h-6zM242 126h6v7h-6zM234 135h6v7h-6z"/>
+        <path fill="url(#brick)" d="M136 157h128v32H136z"/>
+        <path stroke="#ffb467" stroke-width="3" stroke-dasharray="4 9 2 11" d="M138 179h122"/>
+        <path fill="#0b1930" d="M0 182h38v3h61v-3h27v4h61v-3h56v3h62v-6h31v14H0z"/>
+        <path fill="#122e50" d="M0 192h336v44H0z"/>
+        <g class="shimmer" fill="none" stroke-width="2">
+          <path stroke="#66baca" d="M6 197h29m10 11h20m62 1h32m-9 6h22m42-10h31m27-7h37m-12 8h29M2 223h42m23 6h36m148-9h23m-72 7h30m71-2h22m-224-29h29m48 33h12"/>
+          <path stroke="#ffb071" d="M136 197h111m-89 5h61m-17 5h13m-36 0h16m-16 7h30m-21 7h11m91-25h10M21 201h10m-9 9h6m183 7h10m58-10h12"/>
+        </g>
+        <g class="bob">
+          <path fill="#0b192c" d="M37 205h27v-8h11v-8h3v8h14v8h26l-8 12H51z"/>
+          <path fill="#f3d9b4" d="M59 199h42v6H59z"/><path stroke="#426681" stroke-width="4" stroke-dasharray="5 3" d="M62 202h37"/>
+          <path fill="#ed7452" d="M43 210h71l-4 5H49z"/>
+          <path stroke="#91cad0" stroke-width="2" d="M23 218h91m-50 4h35"/>
+        </g>
+        <g class="rain" opacity="0.62"><rect y="-80" width="400" height="330" fill="url(#drops)"/></g>
+        <path fill="#bcefff" opacity=".07" d="M180 0h34L96 236H62zM224 0h12L118 236h-12zM327 0h9v18L227 236h-18z"/>
+      </g>
+      <path fill="#101a30" d="M80 0h10v236H80zM0 60h336v9H0z"/>
+      <path fill="#4d6480" d="M90 0h2v60h-2zM90 69h2v167h-2zM0 60h80v2H0zM92 60h244v2H92zM0 234h336v2H0z"/>
+    </g>
+    <path fill="#111429" d="M17 287h387v21H17z"/>
+    <path fill="#a86249" d="M18 286h384v16H18z"/><path fill="#f1a466" d="M18 286h384v5H18z"/>
+    <path fill="#754045" d="M30 294h73v3H30zM245 295h30v3h-30zM19 300h383v4H19z"/>
+
+    <!-- Hand-lettered nameplate, with a pixel flame for Prometheus. -->
+    <path fill="#0c1022" d="M413 27h437v98H413z"/>
+    <path fill="#7f5350" d="M417 31h429v90H417z"/>
+    <path fill="#ffcf83" d="M421 35h421v50H421z"/>
+    <path fill="#ffe9b7" d="M421 35h421v46H421z"/>
+    <path fill="#fff5ce" d="M421 35h421v4H421z"/>
+    <g transform="translate(437 46) scale(3.42 4)" fill="none" stroke="#302335" stroke-linecap="square" stroke-linejoin="bevel">
+      <path d="M0 0v6h3V5h1V1H3V0H0"/>
+      <path id="O" transform="translate(7)" d="M1 0h2v1h1v4H3v1H1V5H0V1h1z"/>
+      <path transform="translate(14)" d="M0 6V0h1v2h1v1h0V2h1V0h1v6"/>
+      <path id="I" transform="translate(21)" d="M0 0h4M2 0v6M0 6h4"/>
+      <path id="N" transform="translate(28)" d="M0 6V0v1h1v1h1v2h1v1h1v1-6"/>
+      <use href="#I" x="14"/>
+      <path transform="translate(42)" d="M0 0v6m4-6v1H3v1H2v1H0m2 0v1h1v1h1v1"/>
+      <path id="E" transform="translate(54)" d="M4 0H0v6h4M0 3h3"/>
+      <use href="#I" x="40"/>
+      <path transform="translate(68)" d="M4 0H1v1H0v1h1v1h2v1h1v1H3v1H0"/>
+      <use href="#E" x="21"/>
+      <use href="#N" x="54"/>
+      <path transform="translate(89)" d="M0 0v6h3V5h1V4H3V3H0m3 0V2h1V1H3V0H0"/>
+      <use href="#E" x="42"/>
+      <path transform="translate(103)" d="M0 6V0h3v1h1v1H3v1H0m2 0v1h1v1h1v1"/>
+      <path transform="translate(110)" d="M4 1V0H1v1H0v4h1v1h3V3H2"/>
+    </g>
+    <path fill="#101c2d" d="M421 85h421v32H421z"/>
+    <g transform="translate(453 88)">
+      <path fill="#ff7847" d="M4 17H2v-3H0V7h2v3h3V5h2V0h3v4h2v4h2V5h2v3h2v2h2v5h-2v2zM3 19h14v2H3zM6 23h8v2H6z"/>
+      <path fill="#ffcf74" d="M6 17v-6h2v2h2V8h2v4h2v5z"/>
+    </g>
+    <text x="487" y="107" style="font-size:19px;font-weight:bold" fill="#9cf2d5">windows_exporter maintainer</text>
+
+    <!-- Wall clock set to the timestamp of the Hamburg weather sample. -->
+    <g transform="translate(921 76)">
+      <circle cy="4" r="44" fill="#0d1226"/>
+      <circle r="42" fill="#89504b"/><circle r="38" fill="#392734"/><circle r="34" fill="#ffe7b0"/>
+      <path stroke="#ab7261" stroke-width="4" d="M0-31v5m0 52v5m-31-31h5m52 0h5"/>
+      <path stroke="#352937" stroke-width="5" transform="rotate(195.0)" d="M0 0v-17"/>
+      <path stroke="#352937" stroke-width="3" transform="rotate(180)" d="M0 5v-31"/>
+      <circle r="4" fill="#e77149"/>
+    </g>
+
+    <!-- A shelf in the colors of the language chart. -->
+    <path fill="#0c1527" d="M866 208h121v19H866zM878 227h8v9h-8zM968 227h8v9h-8z"/>
+    <path fill="#995849" d="M864 208h123v13H864z"/><path fill="#e99a5c" d="M864 207h123v4H864z"/>
+    <path fill="#55c9e6" d="M877 150h17v57h-17z"/>
+    <path fill="#ff9570" d="M897 157h13v50h-13z"/>
+    <path fill="#88d976" d="M913 145h14v62h-14z"/>
+    <path fill="#b39af8" d="M930 162h12v45h-12z"/>
+    <path fill="#93a6bc" d="M945 153l13-4 17 54-13 4z"/>
+    <path fill="#13192c" opacity=".48" d="M877 156h17v4h-17zM897 163h13v6h-13zM913 151h14v3h-14zM913 157h14v3h-14zM930 170h12v5h-12zM877 195h65v4h-65zM948 162l13-4 2 6-13 4z"/>
+    <path fill="#fff1bc" d="M883 166h5v15h-5zM901 175h5v9h-5zM917 169h6v5h-6zM933 180h6v5h-6zM957 179l5-2 4 12-5 2z"/>
+
+    <!-- Plant and weather station under the sill. -->
+    <path fill="#20635a" d="M75 380v-81h7v24h7v-14h7v-9h6v15h-6v15H83v21h8v-6h9v-6h6v10H96v7H82v24zM65 370v-27H53v-20h7v13h10v13h8v28z"/>
+    <path fill="#258664" d="M70 313H54v-9h-8v-24h8v-7h9v8h9v12h6v25h-8zM49 334H35v-8h-8v-17h20v7h11v18zM90 321v-20h8v-10h8v-7h25v11h-7v11h-7v7h-13v8zM98 355v-17h8v-7h26v6h-6v9h-10v9zM54 365H33v-6H22v-13h24v4h14v16z"/>
+    <path fill="#64c989" d="M48 279h7v11h7v12h7v8H57v-6h-9zM95 305h8v-8h8v-6h14v5h-8v8h-9v5H95zM28 310h18v6h8v5H38v-4H28zM104 338h6v-5h19v5h-12v5h-13zM24 347h18v4h11v6H40v-5H24z"/>
+    <path fill="#ae5443" d="M43 368h68v16h-5v31h-5v14H54v-14h-6v-31h-5z"/>
+    <path fill="#df7853" d="M48 374h41v9H48zM54 390h30v32H59v-10h-5z"/>
+    <path fill="#ffb16d" d="M43 368h68v6H43zM55 390h6v17h-6z"/>
+    <path fill="#773940" d="M48 382h58v6H48zM54 424h47v5H54z"/>
+    <g transform="translate(-13 -4)">
+      <path fill="#081426" d="M143 320h177v72H143z"/>
+      <path fill="#455571" d="M146 322h171v65H146z"/>
+      <path fill="#0c1a2a" d="M150 326h163v57H150z"/>
+      <text x="231" y="348" fill="#b3cde4" text-anchor="middle" style="letter-spacing:1px">HAMBURG 18:30</text>
+      <text x="231" y="372" fill="#ffcf82" text-anchor="middle" style="font-size:17px;font-weight:bold">5°C · Showers</text>
+    </g>
+
+    <!-- Lamp, desk, cable and keyboard. -->
+    <path fill="none" stroke="#0c1123" stroke-width="5" d="M661 361v36h-7v12h-9v5h-43v-5h-6v-15h-8v-22"/>
+    <path fill="#452837" d="M313 367h629v30H313zM334 396h25v34h-25zM898 396h24v34h-24z"/>
+    <path fill="#985046" d="M337 396h12v34h-12zM901 396h12v34h-12zM316 379h623v12H316z"/>
+    <path fill="#d68051" d="M312 365h630v14H312z"/>
+    <path fill="#ffbb70" d="M312 365h630v5H312z"/>
+    <path fill="#703846" d="M322 385h87v3h-87zM475 382h138v3H475zM853 385h48v3h-48zM733 383h49v3h-49z"/>
+    <path fill="#9b6254" d="M363 220h10v144h-10zM343 358h51v8h-51z"/>
+    <path fill="#f3a156" d="M364 223h4v134h-4zM346 357h43v4h-43z"/>
+    <ellipse cx="361" cy="214" rx="112" ry="115" fill="url(#warm)"/>
+    <path fill="url(#beam)" d="M339 230h56l45 135H289z"/>
+    <path fill="#e58b41" d="M347 198h41v9h4v11h5v15h-60v-15h5v-11h5z"/>
+    <path fill="#ffcf5f" d="M347 198h33v10h5v13h4v9h-52v-12h5v-11h5z"/>
+    <path fill="#fff1a1" d="M337 226h60v7h-60zM360 233h15v6h-15z"/>
+
+    <!-- Terminal. The viewport stays fixed while the lines move behind it. -->
+    <ellipse cx="631" cy="249" rx="323" ry="166" fill="url(#cool)" opacity=".55"/>
+    <path fill="#111527" d="M405 137h452v210H405zM603 344h56v17h41v6H560v-6h43z"/>
+    <path fill="#50637b" d="M407 138h448v202H407zM608 340h46v17h-46zM570 358h122v5H570z"/>
+    <path fill="#303c57" d="M410 142h442v198H410zM608 344h46v6h-46z"/>
+    <path fill="#0c1121" d="M415 146h432v182H415z"/>
+    <path fill="#0a1826" d="M419 150h424v174H419z"/>
+    <path fill="#15293b" d="M419 150h424v35H419z"/>
+    <path fill="#73e8bb" d="M826 332h9v4h-9z"/>
+    <text x="432" y="174" fill="#e6f4f3" style="font-weight:bold"><tspan fill="#77e6c6">$ </tspan>git log --oneline</text>
+    <path class="blink" fill="#83ebcb" d="M625 160h9v16h-9z"/>
+    <g clip-path="url(#screen)">
+      <g class="log"><text x="432" y="204" fill="#ffbf7f">2f93ebe<tspan x="516" fill="#70dece">windows_exporter</tspan><tspan x="832" fill="#95adcc" text-anchor="end">#3009</tspan></text>
+<text x="432" y="225" fill="#e1ecfd">fix(config): reject more than one YAML</text>
+<text x="432" y="244" fill="#e1ecfd">document</text>
+<text x="432" y="270" fill="#ffbf7f">767cd29<tspan x="516" fill="#70dece">windows_exporter</tspan><tspan x="832" fill="#95adcc" text-anchor="end">#3002</tspan></text>
+<text x="432" y="291" fill="#e1ecfd">fix(collector): report missing</text>
+<text x="432" y="310" fill="#e1ecfd">performance counter data</text>
+<text x="432" y="336" fill="#ffbf7f">cd69417<tspan x="516" fill="#70dece">windows_exporter</tspan><tspan x="832" fill="#95adcc" text-anchor="end">#3011</tspan></text>
+<text x="432" y="357" fill="#e1ecfd">fix(net): don&#x27;t publish duplicate status</text>
+<text x="432" y="376" fill="#e1ecfd">series</text>
+<text x="432" y="402" fill="#ffbf7f">15415f2<tspan x="516" fill="#70dece">windows_exporter</tspan><tspan x="832" fill="#95adcc" text-anchor="end">#3008</tspan></text>
+<text x="432" y="423" fill="#e1ecfd">fix(collector): report a queue timeout</text>
+<text x="432" y="442" fill="#e1ecfd">only behind another scrape</text>
+<text x="432" y="468" fill="#ffbf7f">b5ff58e<tspan x="516" fill="#70dece">windows_exporter</tspan><tspan x="832" fill="#95adcc" text-anchor="end">#3010</tspan></text>
+<text x="432" y="489" fill="#e1ecfd">fix(pdh): reject second values of</text>
+<text x="432" y="508" fill="#e1ecfd">formatted counters</text>
+<text x="432" y="534" fill="#ffbf7f">d50ea77<tspan x="516" fill="#70dece">windows_exporter</tspan><tspan x="832" fill="#95adcc" text-anchor="end">#3006</tspan></text>
+<text x="432" y="555" fill="#e1ecfd">fix(collector): share one MI session</text>
+<text x="432" y="574" fill="#e1ecfd">between concurrent builds</text>
+<text x="432" y="600" fill="#ffbf7f">80d681e<tspan x="516" fill="#70dece">windows_exporter</tspan><tspan x="832" fill="#95adcc" text-anchor="end">#3007</tspan></text>
+<text x="432" y="621" fill="#e1ecfd">fix(collector): close collectors that</text>
+<text x="432" y="640" fill="#e1ecfd">were disabled after Build</text>
+<text x="432" y="666" fill="#ffbf7f">5376e0c<tspan x="516" fill="#70dece">windows_exporter</tspan><tspan x="832" fill="#95adcc" text-anchor="end">#3003</tspan></text>
+<text x="432" y="687" fill="#e1ecfd">fix(service): report services whose</text>
+<text x="432" y="706" fill="#e1ecfd">configuration can&#x27;t be read</text>
+<text x="432" y="732" fill="#ffbf7f">2f93ebe<tspan x="516" fill="#70dece">windows_exporter</tspan><tspan x="832" fill="#95adcc" text-anchor="end">#3009</tspan></text>
+<text x="432" y="753" fill="#e1ecfd">fix(config): reject more than one YAML</text>
+<text x="432" y="772" fill="#e1ecfd">document</text>
+<text x="432" y="798" fill="#ffbf7f">767cd29<tspan x="516" fill="#70dece">windows_exporter</tspan><tspan x="832" fill="#95adcc" text-anchor="end">#3002</tspan></text>
+<text x="432" y="819" fill="#e1ecfd">fix(collector): report missing</text>
+<text x="432" y="838" fill="#e1ecfd">performance counter data</text></g>
+    </g>
+    <path fill="#1e263e" d="M513 361h234v5h7v9H506v-9h7z"/>
+    <path fill="url(#keys)" d="M516 362h228v9H516z"/>
+    <path fill="#b7cde0" d="M596 368h60v4h-60z"/>
+    <path fill="#364563" d="M781 364h30v5h5v6h-41v-6h6z"/>
+    <path fill="#91a2bc" d="M781 364h23v5h-23z"/>
+
+    <!-- Coffee and a sleeping ginger cat. -->
+    <path fill="#11182c" d="M866 365h58v5h-58z"/>
+    <path fill="#ffe5b6" d="M876 330h35v6h12v5h5v12h-5v5h-12v7h-31v-5h-4z"/>
+    <path fill="#212842" d="M911 342h10v10h-10z"/>
+    <path fill="#e5ac76" d="M902 334h9v24h-5v7h-26v-5h22z"/>
+    <path fill="#a24a3b" d="M883 342h5v4h4v-4h5v9h-4v4h-6v-4h-4z"/>
+    <path class="steam" fill="#ffedd5" opacity=".3" d="M882 325v-8h4v-6h-4v-8h4v7h4v9h-4v6zM895 322v-8h4v-6h-4v-7h4v5h4v10h-4v6z"/>
+    <path fill="#352437" d="M743 438h27v-5h166v6h22v7h-37v4H778v-4h-35z"/>
+    <path fill="#d8783b" d="M815 422v10h-17v5h-29v-5h-9v-9h12v5h17v-6z"/>
+    <path fill="#ffdd9b" d="M760 423h12v5h5v9h-8v-5h-9z"/>
+    <g class="sleep">
+      <path fill="#f39c4f" d="M804 439v-18h7v-9h12v-6h34v5h12v11h11v17z"/>
+      <path fill="#ffbd6b" d="M811 427v-10h10v-7h36v5h10v12z"/>
+      <path fill="#d87541" d="M826 406h7v12h-7zM841 406h7v9h-7zM811 419h8v7h-8z"/>
+    </g>
+    <path fill="#f9aa58" d="M855 432v-20h4v-12h6v4h5v5h14v-5h5v-4h6v32h-6v6h-28v-6z"/>
+    <path fill="#ffe3a3" d="M849 428h14v5h8v-7h12v7h8v6h-29v4h-20v-9h7zM879 434h13v3h7v6h-20z"/>
+    <path fill="#ce6942" d="M872 409h7v8h-7zM862 408h4v5h-4zM888 408h4v5h-4z"/>
+    <path stroke="#522d34" stroke-width="3" fill="none" d="M862 421v3h7v-3m14 0v3h7v-3m-16 7h5"/>
+  </g>
+</svg>
