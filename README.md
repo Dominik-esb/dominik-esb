@@ -1,10 +1,12 @@
-![Dominik Eisenberg, Platform Engineer in Hamburg](./harbor.svg)
+![Dominik Eisenberg, windows_exporter maintainer. A Hamburg desk with the Elbphilharmonie outside the window and recent public commits on screen.](https://raw.githubusercontent.com/Dominik-esb/dominik-esb/harbor/harbor.svg)
 
-Hey👋, I’m Dominik. I’m a platform engineer based in Hamburg, Germany. I work with Kubernetes on Azure, mostly around deployment automation and monitoring.
+<sub>Hamburg weather by [Open-Meteo](https://open-meteo.com/) · [Latest public commits](https://github.com/search?q=author%3ADominik-esb+is%3Apublic+-repo%3ADominik-esb%2Fdominik-esb&type=commits&s=committer-date&o=desc) · Updated hourly</sub>
 
-**I maintain the [windows_exporter](https://github.com/prometheus-community/windows_exporter/pulls?q=is%3Apr+author%3ADominik-esb+is%3Amerged).** 
+## I maintain [windows_exporter](https://github.com/prometheus-community/windows_exporter)
 
-**Ask me about [Hyper-V monitoring](https://github.com/prometheus-community/windows_exporter/pull/2780)** or getting Windows metrics into Prometheus.
+Moin 👋 I’m Dominik, a platform engineer based in Hamburg, Germany. I work with Kubernetes on Azure, mostly around deployment automation and monitoring.
+
+**Ask me about [Hyper-V monitoring](https://github.com/prometheus-community/windows_exporter/pull/2780)** or getting Windows metrics into Prometheus. [See my merged changes to windows_exporter](https://github.com/prometheus-community/windows_exporter/pulls?q=is%3Apr+author%3ADominik-esb+is%3Amerged).
 
 ## Projects
 
