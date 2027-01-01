@@ -172,7 +172,7 @@
     </g>
     <text x="487" y="107" style="font-size:19px;font-weight:bold" fill="#9cf2d5">windows_exporter maintainer</text>
 
-    <!-- Wall clock set to the timestamp of the Hamburg weather sample. -->
+    <!-- Wall clock set to Hamburg time when the image was rendered. -->
     <g transform="translate(921 76)">
       <circle cy="4" r="44" fill="#0d1226"/>
       <circle r="42" fill="#89504b"/><circle r="38" fill="#392734"/><circle r="34" fill="#ffe7b0"/>

@@ -1,3 +1,4 @@
+import datetime
 import unittest
 
 import room
@@ -19,11 +20,14 @@ class RoomTests(unittest.TestCase):
             (0, 85, 'class="snow"'), (1, 95, 'class="bolt"'),
         ]:
             with self.subTest(day=day, code=code):
+                # The sample is older than the render: the clock shows the render time.
                 svg = room.render(dict(time="2026-01-03T18:30", is_day=day,
-                                       weather_code=code, temperature_2m=-3.6), [sample()])
+                                       weather_code=code, temperature_2m=-3.6), [sample()],
+                                  datetime.datetime(2026, 1, 3, 18, 42))
                 self.assertIn(art, svg)
-                self.assertIn("HAMBURG 18:30", svg)
-                self.assertIn("rotate(195.0)", svg)
+                self.assertIn("HAMBURG 18:42", svg)
+                self.assertIn("rotate(201.0)", svg)
+                self.assertIn("rotate(252)", svg)
                 self.assertIn("-4°C", svg)
 
     def test_filter_and_deduplicate(self):

@@ -2,7 +2,8 @@ name: Refresh Hamburg room
 
 on:
   schedule:
-    - cron: '23 * * * *'
+    # GitHub often skips scheduled runs, so ask four times an hour.
+    - cron: '8,23,38,53 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -30,7 +31,7 @@ jobs:
           python3 -m unittest test_room
           python3 room.py > "$RUNNER_TEMP/harbor.svg"
 
-      # Keep hourly weather updates out of the profile's main branch.
+      # Keep the frequent weather updates out of the profile's main branch.
       - uses: actions/checkout@v6
         with:
           ref: harbor

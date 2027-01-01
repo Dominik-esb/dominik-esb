@@ -43,8 +43,9 @@ def condition(code):
     raise ValueError(f"Unknown weather code {code}")
 
 
-def window(current):
-    stamp = datetime.datetime.fromisoformat(current["time"])
+def window(current, stamp):
+    # stamp is the render time. The weather sample's own time is rounded down
+    # to a quarter hour, so it would set the clock up to 15 minutes slow.
     day = current["is_day"]
     code = current["weather_code"]
     label = condition(code)
@@ -130,13 +131,16 @@ def terminal(items):
     return dict(rows="\n".join(rows), scroll="\n".join(frames), seconds=4 * count)
 
 
-def render(current, items):
+def render(current, items, now):
     template = string.Template((ROOT / "room.svg.in").read_text(encoding="utf-8"))
-    svg = template.substitute(**window(current), **terminal(items))
+    svg = template.substitute(**window(current, now), **terminal(items))
     ET.fromstring(svg)
     return svg
 
 
 if __name__ == "__main__":
-    result = render(fetch(WEATHER_URL)["current"], fetch(COMMITS_URL)["items"])
+    weather = fetch(WEATHER_URL)
+    # Open-Meteo reports Hamburg's UTC offset, so no time zone database is needed.
+    hamburg = datetime.timezone(datetime.timedelta(seconds=weather["utc_offset_seconds"]))
+    result = render(weather["current"], fetch(COMMITS_URL)["items"], datetime.datetime.now(hamburg))
     sys.stdout.write(result)
