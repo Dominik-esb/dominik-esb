@@ -1,7 +1,5 @@
 ![Dominik Eisenberg, windows_exporter maintainer. A Hamburg desk with the Elbphilharmonie outside the window and recent public commits on screen.](https://raw.githubusercontent.com/Dominik-esb/dominik-esb/harbor/harbor.svg)
 
-<sub>Hamburg weather by [Open-Meteo](https://open-meteo.com/) · [Latest public commits](https://github.com/search?q=author%3ADominik-esb+is%3Apublic+-repo%3ADominik-esb%2Fdominik-esb&type=commits&s=committer-date&o=desc) · Updated hourly</sub>
-
 ## I maintain [windows_exporter](https://github.com/prometheus-community/windows_exporter)
 
 Moin 👋 I’m Dominik, a platform engineer based in Hamburg, Germany. I work with Kubernetes on Azure, mostly around deployment automation and monitoring.
