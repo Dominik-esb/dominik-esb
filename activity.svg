@@ -3,7 +3,7 @@
 <path d="M505 32V308" stroke="#293848"/>
 <g font-family="Helvetica,Arial,sans-serif">
 <text x="32" y="44" text-anchor="start" font-size="23" font-weight="600" fill="#75baff">Contributions</text>
-<text x="470" y="43" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">343 in 12 months</text>
+<text x="470" y="43" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">368 in 12 months</text>
 <g transform="translate(158 89)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(141 95)" fill="#263747">
@@ -324,13 +324,15 @@
 <path d="M-16 0l16 5.5 16-5.5v30l-16 5.5-16-5.5z" fill="#106443"/>
 <path d="M0 5.5l16-5.5v30l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
-<g transform="translate(379 197)" fill="#37c671">
-<path d="M-16 0l16 5.5 16-5.5v18l-16 5.5-16-5.5z" fill="#106443"/>
-<path d="M0 5.5l16-5.5v18l-16 5.5z" fill="#093e32"/>
+<g transform="translate(379 179)" fill="#87eda2">
+<path d="M-16 0l16 5.5 16-5.5v36l-16 5.5-16-5.5z" fill="#106443"/>
+<path d="M0 5.5l16-5.5v36l-16 5.5z" fill="#093e32"/>
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <g transform="translate(328 197)" fill="#87eda2">
 <path d="M-16 0l16 5.5 16-5.5v24l-16 5.5-16-5.5z" fill="#106443"/>
 <path d="M0 5.5l16-5.5v24l-16 5.5z" fill="#093e32"/>
+<path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
+<g transform="translate(362 221)" fill="#263747">
 <path d="M0-5.5L16 0 0 5.5-16 0Z"/></g>
 <text x="32" y="259" text-anchor="start" font-size="16" font-weight="400" fill="#bdcbd9">Last 18 weeks</text>
 <rect x="378" y="246" width="14" height="14" rx="3" fill="#263747"/>
@@ -343,24 +345,24 @@
 <text x="540" y="44" text-anchor="start" font-size="23" font-weight="600" fill="#75baff">Most used languages</text>
 <text x="540" y="86" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">Go</text>
 <rect x="666" y="75" width="228.00" height="10" rx="5" fill="#243344"/>
-<rect x="666" y="75" width="121.41" height="10" rx="5" fill="#55c9e6"/>
-<text x="968" y="86" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">53.3%</text>
+<rect x="666" y="75" width="120.12" height="10" rx="5" fill="#55c9e6"/>
+<text x="968" y="86" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">52.7%</text>
 <text x="540" y="122" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">Swift</text>
 <rect x="666" y="111" width="228.00" height="10" rx="5" fill="#243344"/>
-<rect x="666" y="111" width="55.16" height="10" rx="5" fill="#ff9570"/>
-<text x="968" y="122" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">24.2%</text>
+<rect x="666" y="111" width="54.57" height="10" rx="5" fill="#ff9570"/>
+<text x="968" y="122" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">23.9%</text>
 <text x="540" y="158" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">Shell</text>
 <rect x="666" y="147" width="228.00" height="10" rx="5" fill="#243344"/>
-<rect x="666" y="147" width="20.32" height="10" rx="5" fill="#88d976"/>
-<text x="968" y="158" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">8.9%</text>
+<rect x="666" y="147" width="20.10" height="10" rx="5" fill="#88d976"/>
+<text x="968" y="158" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">8.8%</text>
 <text x="540" y="194" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">HTML</text>
 <rect x="666" y="183" width="228.00" height="10" rx="5" fill="#243344"/>
-<rect x="666" y="183" width="12.33" height="10" rx="5" fill="#b39af8"/>
+<rect x="666" y="183" width="12.20" height="10" rx="5" fill="#b39af8"/>
 <text x="968" y="194" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">5.4%</text>
 <text x="540" y="230" text-anchor="start" font-size="18" font-weight="400" fill="#bdcbd9">Other</text>
 <rect x="666" y="219" width="228.00" height="10" rx="5" fill="#243344"/>
-<rect x="666" y="219" width="18.78" height="10" rx="5" fill="#8194a8"/>
-<text x="968" y="230" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">8.2%</text>
+<rect x="666" y="219" width="21.00" height="10" rx="5" fill="#8194a8"/>
+<text x="968" y="230" text-anchor="end" font-size="18" font-weight="400" fill="#bdcbd9">9.2%</text>
 <text x="540" y="259" text-anchor="start" font-size="16" font-weight="400" fill="#bdcbd9">By code size · public repos excluding forks</text>
 <text x="540" y="306" text-anchor="start" font-size="19" font-weight="400" fill="#eef5fc">8 repositories</text>
 <text x="968" y="306" text-anchor="end" font-size="19" font-weight="400" fill="#eef5fc">★  11 stars</text>
