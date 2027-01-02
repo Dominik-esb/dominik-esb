@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
   <title>Dominik Eisenberg · windows_exporter maintainer</title>
-  <desc>Hamburg on 02 Jan 2027 at 01:50 local time. Rain, 2°C. The Elbphilharmonie and the harbor seen from my desk. Recent public commits scroll on the monitor.</desc>
+  <desc>Hamburg on 02 Jan 2027 at 08:25 local time. Overcast, 3°C. The Elbphilharmonie and the harbor seen from my desk. Recent public commits scroll on the monitor.</desc>
   <style>
     text {font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:16px}
     @keyframes log {
@@ -139,7 +139,7 @@
           <path fill="#ed7452" d="M43 210h71l-4 5H49z"/>
           <path stroke="#91cad0" stroke-width="2" d="M23 218h91m-50 4h35"/>
         </g>
-        <g class="rain" opacity="0.62"><rect y="-80" width="400" height="330" fill="url(#drops)"/></g>
+        
         <path fill="#bcefff" opacity=".07" d="M180 0h34L96 236H62zM224 0h12L118 236h-12zM327 0h9v18L227 236h-18z"/>
       </g>
       <path fill="#101a30" d="M80 0h10v236H80zM0 60h336v9H0z"/>
@@ -185,8 +185,8 @@
       <circle cy="4" r="44" fill="#0d1226"/>
       <circle r="42" fill="#89504b"/><circle r="38" fill="#392734"/><circle r="34" fill="#ffe7b0"/>
       <path stroke="#ab7261" stroke-width="4" d="M0-31v5m0 52v5m-31-31h5m52 0h5"/>
-      <path stroke="#352937" stroke-width="5" transform="rotate(55.0)" d="M0 0v-17"/>
-      <path stroke="#352937" stroke-width="3" transform="rotate(300)" d="M0 5v-31"/>
+      <path stroke="#352937" stroke-width="5" transform="rotate(252.5)" d="M0 0v-17"/>
+      <path stroke="#352937" stroke-width="3" transform="rotate(150)" d="M0 5v-31"/>
       <circle r="4" fill="#e77149"/>
     </g>
 
@@ -213,8 +213,8 @@
       <path fill="#081426" d="M143 320h177v72H143z"/>
       <path fill="#455571" d="M146 322h171v65H146z"/>
       <path fill="#0c1a2a" d="M150 326h163v57H150z"/>
-      <text x="231" y="348" fill="#b3cde4" text-anchor="middle" style="letter-spacing:1px">HAMBURG 01:50</text>
-      <text x="231" y="372" fill="#ffcf82" text-anchor="middle" style="font-size:17px;font-weight:bold">2°C · Rain</text>
+      <text x="231" y="348" fill="#b3cde4" text-anchor="middle" style="letter-spacing:1px">HAMBURG 08:25</text>
+      <text x="231" y="372" fill="#ffcf82" text-anchor="middle" style="font-size:17px;font-weight:bold">3°C · Overcast</text>
     </g>
 
     <!-- Lamp, desk, cable and keyboard. -->
@@ -244,34 +244,36 @@
     <text x="432" y="174" fill="#e6f4f3" style="font-weight:bold"><tspan fill="#77e6c6">$ </tspan>git log --oneline</text>
     <path class="blink" fill="#83ebcb" d="M625 160h9v16h-9z"/>
     <g clip-path="url(#screen)">
-      <g class="log"><text x="432" y="204" fill="#ffbf7f">e082aaf<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
-<text x="432" y="225" fill="#e1ecfd">Keep extension upload errors until an</text>
-<text x="432" y="244" fill="#e1ecfd">upload succeeds</text>
-<text x="432" y="270" fill="#ffbf7f">192a872<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
-<text x="432" y="291" fill="#e1ecfd">Keep the time of results queued during</text>
-<text x="432" y="310" fill="#e1ecfd">an outage</text>
-<text x="432" y="336" fill="#ffbf7f">9fefc10<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
-<text x="432" y="357" fill="#e1ecfd">Add hopscope-server command</text>
-<text x="432" y="402" fill="#ffbf7f">57b3321<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
-<text x="432" y="423" fill="#e1ecfd">Add admin endpoints for tests, agents</text>
-<text x="432" y="442" fill="#e1ecfd">and tokens</text>
-<text x="432" y="468" fill="#ffbf7f">97f73ce<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
-<text x="432" y="489" fill="#e1ecfd">Add agent enrolment, config and results</text>
-<text x="432" y="508" fill="#e1ecfd">endpoints</text>
-<text x="432" y="534" fill="#ffbf7f">9a796f3<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
-<text x="432" y="555" fill="#e1ecfd">Harden service units, backoff and</text>
-<text x="432" y="574" fill="#e1ecfd">Windows data directory</text>
-<text x="432" y="600" fill="#ffbf7f">1e3549c<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
-<text x="432" y="621" fill="#e1ecfd">Add HTTP server with admin sessions and</text>
-<text x="432" y="640" fill="#e1ecfd">UI files</text>
-<text x="432" y="666" fill="#ffbf7f">7f72c53<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
-<text x="432" y="687" fill="#e1ecfd">Add reverse DNS and origin AS lookups</text>
-<text x="432" y="732" fill="#ffbf7f">e082aaf<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
-<text x="432" y="753" fill="#e1ecfd">Keep extension upload errors until an</text>
-<text x="432" y="772" fill="#e1ecfd">upload succeeds</text>
-<text x="432" y="798" fill="#ffbf7f">192a872<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
-<text x="432" y="819" fill="#e1ecfd">Keep the time of results queued during</text>
-<text x="432" y="838" fill="#e1ecfd">an outage</text></g>
+      <g class="log"><text x="432" y="204" fill="#ffbf7f">4b4f0d0<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
+<text x="432" y="225" fill="#e1ecfd">Document failure reasons and the server</text>
+<text x="432" y="244" fill="#e1ecfd">heartbeat stat</text>
+<text x="432" y="270" fill="#ffbf7f">d44a8ce<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
+<text x="432" y="291" fill="#e1ecfd">Name an unreachable server and missing</text>
+<text x="432" y="310" fill="#e1ecfd">access</text>
+<text x="432" y="336" fill="#ffbf7f">4bb8b8d<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
+<text x="432" y="357" fill="#e1ecfd">Say why a check failed or a path is</text>
+<text x="432" y="376" fill="#e1ecfd">incomplete</text>
+<text x="432" y="402" fill="#ffbf7f">cc6cfa7<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
+<text x="432" y="423" fill="#e1ecfd">Give containers a server address that</text>
+<text x="432" y="442" fill="#e1ecfd">works</text>
+<text x="432" y="468" fill="#ffbf7f">9aa869e<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
+<text x="432" y="489" fill="#e1ecfd">Show no latency without replies, and</text>
+<text x="432" y="508" fill="#e1ecfd">reasons</text>
+<text x="432" y="534" fill="#ffbf7f">9e48ec4<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
+<text x="432" y="555" fill="#e1ecfd">Say in the panel why a path or round</text>
+<text x="432" y="574" fill="#e1ecfd">fell short</text>
+<text x="432" y="600" fill="#ffbf7f">42086cb<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
+<text x="432" y="621" fill="#e1ecfd">Show a silent server and only present</text>
+<text x="432" y="640" fill="#e1ecfd">problems</text>
+<text x="432" y="666" fill="#ffbf7f">4f0a7d2<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
+<text x="432" y="687" fill="#e1ecfd">Add two ICMP cases to the shared path</text>
+<text x="432" y="706" fill="#e1ecfd">cases</text>
+<text x="432" y="732" fill="#ffbf7f">4b4f0d0<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
+<text x="432" y="753" fill="#e1ecfd">Document failure reasons and the server</text>
+<text x="432" y="772" fill="#e1ecfd">heartbeat stat</text>
+<text x="432" y="798" fill="#ffbf7f">d44a8ce<tspan x="516" fill="#70dece">hopscope</tspan><tspan x="832" fill="#95adcc" text-anchor="end"></tspan></text>
+<text x="432" y="819" fill="#e1ecfd">Name an unreachable server and missing</text>
+<text x="432" y="838" fill="#e1ecfd">access</text></g>
     </g>
     <path fill="#1e263e" d="M513 361h234v5h7v9H506v-9h7z"/>
     <path fill="url(#keys)" d="M516 362h228v9H516z"/>
